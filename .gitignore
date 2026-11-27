@@ -1,0 +1,21 @@
+# Virtual Environments
+virtual_environment_demo/myenv/
+myenv/
+venv/
+env/
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Distribution / packaging
+*.egg-info/
+dist/
+build/
+
+# IDE files
+.vscode/
+.idea/

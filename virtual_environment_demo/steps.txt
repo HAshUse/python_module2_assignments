@@ -1,0 +1,11 @@
+Create the virtual environment  - python -m venv myenv
+Activate the environment        - myenv\Scripts\activate
+Install requests                - pip install requests
+Install numpy                   - pip install numpy
+View installed packages         - pip list
+Deactivate the environment      - deactivate
+locking package versions        - pip freeze > requirements.txt
+install from requirements.txt   - pip install - r requirements.txt
+Inspect package details/metadata:-pip show package_name
+Check for outdated packages:    - pip list --outdated
+Uninstall a package cleanly     - pip uninstall numpy -y
